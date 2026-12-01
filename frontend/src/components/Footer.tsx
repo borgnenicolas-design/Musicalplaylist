@@ -34,7 +34,8 @@ export default function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>© 2026 Musical Playlist Solo - Tous droits réservés</p>
+        <p>© 2026 Musical Playlist Solo</p>
+        <p> Tous droits réservés</p>
       </div>
     </footer>
   );

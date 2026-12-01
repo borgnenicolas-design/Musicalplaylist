@@ -1,0 +1,41 @@
+.songs-hits {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: center;
+  z-index: 1;
+}
+
+.songs-hits h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.hit {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hit-image {
+  width: 10rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.songs-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.songs-info h3 {
+  font-size: 1.5rem;
+  margin: 0 0 0.3rem;
+}
+
+.songs-info p {
+  font-size: 1.2rem;
+  margin: 0;
+}

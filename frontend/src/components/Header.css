@@ -12,13 +12,9 @@
   font-family: "Caveat", cursive;
 }
 
-/* LOGO */
-
 .header-logo {
   width: 65px;
   height: 65px;
-  border: 2px solid #477f98;
-  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -27,8 +23,6 @@
   font-size: 22px;
   flex-shrink: 0;
 }
-
-/* TITRE ET NAVIGATION */
 
 .header-center {
   flex: 1;
@@ -64,8 +58,6 @@
   background-color: #a9d6e8;
 }
 
-/* MENU ET LANGUES */
-
 .header-actions {
   display: flex;
   align-items: center;
@@ -94,8 +86,6 @@
   font-weight: bold;
   color: #28566b;
 }
-
-/* MENU OUVERT */
 
 .header-nav.open {
   display: flex;

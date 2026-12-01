@@ -29,12 +29,13 @@
 - J'ai pu enfin mettre le logo dans le backend qui renvoie au frontend, je suis assez content de moi
 - Avec beaucoup d'aide, j'ai pu réussir à débugger ma page avec de l'aide
   _ma curiosité prend un peu d'avance_
+- J'ai pu enfin modifier ma base de données, pour y mettre des images liées pour chaque chanson !
 
 ## Besoin d'aide
 
--J'ai besoin d'aide pour le CSS pour le positionnement, sinon en soi, je peux me débrouiller sur certains points.
+- J'ai besoin d'aide pour le CSS pour le positionnement, sinon en soi, je peux me débrouiller sur certains points.
 
-- Comment on passe de le branche main à la branche dev et il faut etre sur quel dossier ?
+- Comment on passe de la branche main à la branche dev et il faut etre sur quel dossier ?
 
 _Pour qu'ensuite, je passe à la branche feature en mettant tous mes US Correspondant, ainsi que faire les PBacklogs et généré ça_
 
@@ -52,3 +53,4 @@ _Pour qu'ensuite, je passe à la branche feature en mettant tous mes US Correspo
 - C'est toujours pas gagné, mais je progresse !
 
 _Il me reste une semaine c'est encore jouable_ !
+_C'est short, très short mais je vois la progression qui s'installe et je suis fier de moi, peut etre un peu trop gourmand mais c'est jouable_
