@@ -7,6 +7,8 @@ import Footer from "./components/Footer.tsx";
 import "./reset.css";
 import "./Pages/SongsPage.css";
 import "./Pages/HomePage.css";
+import SearchPage from "./Pages/SearchPage.tsx";
+import SelectedPage from "./Pages/SelectedPage.tsx";
 
 function App() {
   return (
@@ -15,6 +17,8 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/songs" element={<SongsPage />} />
+        <Route path="/songs/:id" element={<SelectedPage />} />
+        <Route path="/search" element={<SearchPage />} />
       </Routes>
       <Footer />
     </>

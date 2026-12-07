@@ -1,7 +1,7 @@
 # Couleurs pour styliser le CSS
 
 - color: #8299A8, noir pour le footer
-- background-color: #28566B #477F98
+- background-color: #477F98
 
 # Difficultés rencontrés,
 

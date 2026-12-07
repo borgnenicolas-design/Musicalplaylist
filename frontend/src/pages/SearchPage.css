@@ -1,0 +1,23 @@
+.search-page {
+  padding: 2rem;
+  text-align: center;
+}
+
+.search-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-page input {
+  width: 60%;
+  padding: 0.8rem;
+  font-size: 1.2rem;
+  border: 2px solid #477f98;
+  border-radius: 0.5rem;
+  background-color: white;
+  color: #28566b;
+}
+
+.no-results {
+  color: #b22222;
+}

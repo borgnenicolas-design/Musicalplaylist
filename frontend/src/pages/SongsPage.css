@@ -1,13 +1,12 @@
 .songs-hits {
-  grid-column: 1;
-  grid-row: 2;
-  align-self: center;
-  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  width: 100%;
 }
 
 .songs-hits h2 {
-  font-size: 1.8rem;
-  margin-bottom: 1rem;
+  grid-column: 1 / -1;
 }
 
 .hit {
