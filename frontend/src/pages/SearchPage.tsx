@@ -20,7 +20,7 @@ export default function SearchPage() {
 
   useEffect(() => {
     const fetchData = async () => {
-      const response = await fetch("http://localhost:3000/search");
+      const response = await fetch("http://localhost:3000/songs");
       const result = (await response.json()) as search[];
       setSearch(result);
     };
@@ -65,18 +65,19 @@ export default function SearchPage() {
           </p>
         )}
 
-        {filteredSearch.map((song) => (
-          <div
-            className="search-result"
-            key={song.id}
-            onClick={() => selectSong(song.id)}
-          >
-            <img src={song.image_url} alt={song.title} />
-            <h2>{song.title}</h2>
-            <p>{song.artist}</p>
-            <p>{song.release_date}</p>
-          </div>
-        ))}
+        {input.trim() !== "" &&
+          filteredSearch.map((song) => (
+            <div
+              className="search-result"
+              key={song.id}
+              onClick={() => selectSong(song.id)}
+            >
+              <img src={song.image_url} alt={song.title} />
+              <h2>{song.title}</h2>
+              <p>{song.artist}</p>
+              <p>{song.release_date}</p>
+            </div>
+          ))}
       </div>
     </main>
   );

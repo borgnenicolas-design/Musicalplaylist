@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
+import { useNavigate } from "react-router";
 import "./SongsPage.css";
 
 export default function SongsPage() {
+  const navigate = useNavigate();
   type song = {
     id: number;
     title: string;
@@ -27,16 +29,15 @@ export default function SongsPage() {
 
   return (
     <section className="songs-page">
-      <div className="song-title">
-        <h1>Musical Playlist Solo</h1>
-        <p>Personnaliser votre Playlist</p>
-      </div>
-
       <div className="songs-hits">
-        <h2>Hits du moment</h2>
+        <h1>Hits du moment</h1>
 
         {songs.slice(5, 8).map((song, index) => (
-          <div className="hit" key={song.id}>
+          <div
+            className="hit"
+            key={song.id}
+            onClick={() => navigate(`/songs/${song.id}`)}
+          >
             <img
               src={song.image_url}
               alt={`Pochette de ${song.title}`}
@@ -44,7 +45,7 @@ export default function SongsPage() {
             />
 
             <div className="songs-info">
-              <h3>Hit n°{index + 1}</h3>
+              <h2>Hit n°{index + 1}</h2>
               <p>
                 <strong>Titre :</strong> {song.title}
               </p>

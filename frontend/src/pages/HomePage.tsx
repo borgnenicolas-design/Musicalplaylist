@@ -33,8 +33,6 @@ export default function HomePage() {
       </div>
 
       <div className="songs-hits">
-        <h2>Hits du moment</h2>
-
         {songs.map((song) => (
           <div className="song" key={song.id}>
             <img src={song.image_url} alt={song.title} />

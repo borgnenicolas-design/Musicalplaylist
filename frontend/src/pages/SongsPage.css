@@ -5,8 +5,13 @@
   width: 100%;
 }
 
-.songs-hits h2 {
+.songs-hits h1 {
   grid-column: 1 / -1;
+  font-size: 1.8rem;
+  text-align: center;
+  margin: 0 0 1rem;
+  transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .hit {
@@ -14,6 +19,7 @@
   align-items: center;
   gap: 1.5rem;
   margin-bottom: 1.5rem;
+  cursor: pointer;
 }
 
 .hit-image {
@@ -23,13 +29,17 @@
   border-radius: 1rem;
 }
 
+.hit:hover .songs-info p {
+  text-decoration: underline;
+}
+
 .songs-info {
   display: flex;
   flex-direction: column;
   gap: 0.3rem;
 }
 
-.songs-info h3 {
+.songs-info h2 {
   font-size: 1.5rem;
   margin: 0 0 0.3rem;
 }
