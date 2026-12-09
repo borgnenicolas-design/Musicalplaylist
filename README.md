@@ -15,6 +15,10 @@
   Finalement j'ai réussi avec de l'aide un peu assisté, ça à pris du temps, mais j'ai fini par comprendre le principe
 - A pratiquer davantage s'il y a encore des doublons !
 
+- J'ai fetcher dans le vide ma SearchPage, voilà pourquoi je n'y arrivais pas !
+
+- L'IA, m'a clairement fait péter un cable, je luis dis respecte mes règles il trouve un moyen de me les contourner, is ok, not worry, chat gpt takes cares of me very good ! /non je ne rage absolument pas!/
+
 # Désolé pour l'envoi tardif encore une fois ...
 
 - Mais très content d'avoir pu connecter le front, le back, et la db respectivement l'un à l'autre !
@@ -30,10 +34,11 @@
 - Avec beaucoup d'aide, j'ai pu réussir à débugger ma page avec de l'aide
   _ma curiosité prend un peu d'avance_
 - J'ai pu enfin modifier ma base de données, pour y mettre des images liées pour chaque chanson !
+- De pouvoir sélectionné la chanson à la page correspondante, _que ce soit au niveau de la page des hits ou via la page de recherche_
 
 ## Besoin d'aide
 
-- J'ai besoin d'aide pour le CSS pour le positionnement, sinon en soi, je peux me débrouiller sur certains points.
+- J'ai besoin d'aide pour le CSS au niveau du header notamment
 
 - Comment on passe de la branche main à la branche dev et il faut etre sur quel dossier ?
 
@@ -52,5 +57,10 @@ _Pour qu'ensuite, je passe à la branche feature en mettant tous mes US Correspo
 
 - C'est toujours pas gagné, mais je progresse !
 
-_Il me reste une semaine c'est encore jouable_ !
-_C'est short, très short mais je vois la progression qui s'installe et je suis fier de moi, peut etre un peu trop gourmand mais c'est jouable_
+_Il me reste une petite demi-journée à rectifier le tir_
+
+### Time is up Nico !
+
+_Ca compte pas je pouvais pas travailler cette fin de semaine, it's unfair_
+
+- Plus qu'à mettre la maquette et c'est tout bon !
